@@ -1,70 +1,55 @@
-# Getting Started with Create React App
+** Demontration video link
+https://drive.google.com/file/d/1D4MkZbwjLCe_4CkQVVV1lHHgRoYm0HRI/view?usp=drivesdk
+📘 Title:
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+AI-Powered Communication Assistant – email-assist
 
-## Available Scripts
+📘 Overview:
 
-In the project directory, you can run:
+This project is designed to assist customer support teams by automating email retrieval, categorization, and response generation.
 
-### `npm start`
+📘 Architecture:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Frontend: Built using React. Fetches email data from the backend API and displays it.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Backend: Built using Python FastAPI. Connects to Gmail, retrieves emails via IMAP, and exposes an API.
 
-### `npm test`
+Data flow:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+User starts both backend and frontend.
 
-### `npm run build`
+Emails are fetched from the Gmail inbox.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Filtered emails are shown in the dashboard.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Sentiment and priority analysis is performed before presenting results.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+📘 Approach:
 
-### `npm run eject`
+Use secure environment variables for credentials.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Implement CORS to allow communication between frontend and backend.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Use IMAP for retrieving emails.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Present structured data to the user interface.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+📘 Challenges faced:
 
-## Learn More
+Handling email parsing.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Authentication with Gmail using App Password.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Handling asynchronous API requests.
 
-### Code Splitting
+4️⃣ Impact Section
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Explain how this tool can help businesses:
 
-### Analyzing the Bundle Size
+📘 Impact:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This assistant can transform customer support operations by:
+✔ Reducing manual workload: Automatically reads and categorizes emails.
+✔ Ensuring faster, empathetic responses: Prioritizes urgent emails and drafts replies using AI.
+✔ Extracting actionable insights: Highlights important data like contact details and sentiment.
+✔ Improving customer satisfaction: Reduces response times and offers personalized interactions.
